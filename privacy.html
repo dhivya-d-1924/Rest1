@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Kitchen</title>
+  <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white-100 overflow-x-hidden">
+
+<!-- 🔝 Top Bar -->
+<div class="bg-gray-200 text-center text-xs sm:text-sm py-2 px-2">
+  Subscribe to our newsletter -
+  <a href="mailto:mykitchen@gmail.com" class="font-semibold">
+    mykitchen@gmail.com
+  </a>
+</div>
+
+<header class="bg-white shadow-sm">
+
+  <!-- TOP BAR -->
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center">
+
+    <!-- Logo -->
+    <a href="index.html">
+      <img src="images/logo.png" class="h-8 sm:h-10 md:h-12 w-auto">
+    </a>
+
+    <!-- 🔍 Search (RIGHT SIDE) -->
+    <div class="hidden md:flex items-center gap-2 border-b border-gray-400 w-[280px] ml-auto">
+      <input type="text" placeholder="Search"
+        class="w-full px-2 py-1 outline-none bg-transparent text-sm">
+      <button class="bg-red-500 text-white p-2 rounded-full text-sm">
+        🔍
+      </button>
+    </div>
+
+    <!-- 🍔 Mobile Menu -->
+    <button id="menuBtn" class="ml-auto md:hidden text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- 🔗 NAV -->
+  <nav class="hidden md:flex border-t">
+    <div class="max-w-7xl mx-auto w-full px-6 py-3 flex justify-start gap-10 text-sm font-semibold">
+
+      <a href="index.html" class="text-red-500">HOME</a>
+      <a href="recipe.html" class="hover:text-red-500">RECIPES</a>
+      <a href="blog.html" class="hover:text-red-500">BLOG</a>
+      <a href="about.html" class="hover:text-red-500">ABOUT ME</a>
+
+    </div>
+  </nav>
+
+  <!-- 📱 Mobile Nav -->
+  <div id="mobileMenu" class="hidden flex-col items-start max-w-7xl mx-auto px-6 gap-4 py-4 border-t md:hidden">
+
+    <a href="index.html" class="text-red-500">HOME</a>
+    <a href="recipe.html">RECIPES</a>
+    <a href="blog.html">BLOG</a>
+    <a href="about.html">ABOUT ME</a>
+
+    <!-- Mobile Search -->
+    <div class="flex items-center gap-2 border-b border-gray-400 w-full mt-2">
+      <input type="text" placeholder="Search"
+        class="w-full px-2 py-1 outline-none bg-transparent text-sm">
+      <button class="bg-red-500 text-white p-2 rounded-full text-sm">
+        🔍
+      </button>
+    </div>
+
+  </div>
+
+</header>
+<div class="bg-gray-100">
+
+  <!-- Container -->
+  <div class="max-w-4xl mx-auto bg-white p-6 md:p-10 mt-10 rounded-lg shadow">
+
+    <!-- Title -->
+    <h1 class="text-2xl md:text-3xl font-bold text-center mb-6">
+      Privacy Policy
+    </h1>
+
+    <!-- Content -->
+    <div class="text-gray-700 leading-relaxed space-y-4 text-sm md:text-base">
+
+      <p>
+        My kitchen works to ensure that your privacy is protected when using our website.
+        We have a policy setting out how your personal data will be processed and protected.
+        Applicable law and our practices change over time. If we decide to update our Policy,
+        we will post the changes on this site. You should check this page from time to time
+        to ensure that you are happy with any changes.
+      </p>
+
+      <h2 class="text-lg font-bold mt-4">Your Personal Data</h2>
+
+      <p>
+        In providing your personal data, you consent to us using the data collected in order
+        to meet our commitments to you and to provide you with the service you expect.
+        We need your data for the following purposes:
+      </p>
+
+      <!-- List -->
+      <ul class="list-disc pl-5 space-y-2">
+        <li>
+          To create your personal account (i.e. your name and email address).
+        </li>
+        <li>
+          To validate that you are of legal age for shopping online (i.e. date of birth).
+        </li>
+        <li>
+          To process your orders (i.e. your name, postal address, and mode of payment).
+        </li>
+        <li>
+          To send you marketing offers such as newsletters and updates.
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+<!-- FOOTER -->
+<footer class="mt-16 bg-white text-center px-6 py-12 relative">
+
+  <!-- Logo -->
+  <img src="images/logo.png" alt="My Kitchen Logo" class="h-8 w-auto">
+
+  <p class="mt-2 text-gray-600">
+    Healthy recipes for busy people
+  </p>
+
+<!-- Social Icons -->
+<div class="flex justify-center gap-4 mt-5 text-primary text-xl">
+  
+  <a href="https://twitter.com" target="_blank" class="hover:text-blue-400">
+    <i class="bi bi-twitter"></i>
+  </a>
+
+  <a href="https://facebook.com" target="_blank" class="hover:text-blue-600">
+    <i class="bi bi-facebook"></i>
+  </a>
+
+  <a href="https://instagram.com" target="_blank" class="hover:text-pink-500">
+    <i class="bi bi-instagram"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank" class="hover:text-red-500">
+    <i class="bi bi-youtube"></i>
+  </a>
+
+  <a href="https://linkedin.com" target="_blank" class="hover:text-blue-700">
+    <i class="bi bi-linkedin"></i>
+  </a>
+
+</div>
+
+  <!-- Email -->
+  <div class="mt-6 max-w-sm mx-auto relative">
+    <input type="email"
+      placeholder="Enter your email address here"
+      class="w-full border-b border-gray-400 outline-none py-2 pr-10 text-sm bg-transparent"/>
+
+    <span class="absolute right-2 top-1/2 -translate-y-1/2 text-primary">
+      ➤
+    </span>
+  </div>
+
+  <p class="text-xs text-gray-500 mt-2">
+    *Be informed about the latest recipes and workshops
+  </p>
+
+  <!-- Bottom -->
+  <div class="flex flex-col md:flex-row justify-between items-center mt-10 text-sm text-gray-600">
+
+   <a href="privacy.html" class="mb-2 md:mb-0 hover:underline">
+  Privacy Policy
+</a>
+
+    <p>copyrights 2022 © my kitchen</p>
+
+  </div>
+
+</footer>
+</body>
+</html>

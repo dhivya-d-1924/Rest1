@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white-100 overflow-x-hidden">
+
+<!-- 🔝 Top Bar -->
+<div class="bg-gray-200 text-center text-xs sm:text-sm py-2 px-2">
+  Subscribe to our newsletter -
+  <a href="mailto:mykitchen@gmail.com" class="font-semibold">
+    mykitchen@gmail.com
+  </a>
+</div>
+
+<header class="bg-white shadow-sm">
+
+  <!-- TOP BAR -->
+  <div class="max-w-7xl mx-auto px-6 py-3 flex items-center">
+
+    <!-- Logo -->
+    <a href="index.html">
+      <img src="images/logo.png" class="h-8 sm:h-10 md:h-12 w-auto">
+    </a>
+
+    <!-- 🔍 Search (RIGHT SIDE) -->
+    <div class="hidden md:flex items-center gap-2 border-b border-gray-400 w-[280px] ml-auto">
+      <input type="text" placeholder="Search"
+        class="w-full px-2 py-1 outline-none bg-transparent text-sm">
+      <button class="bg-red-500 text-white p-2 rounded-full text-sm">
+        🔍
+      </button>
+    </div>
+
+    <!-- 🍔 Mobile Menu -->
+    <button id="menuBtn" class="ml-auto md:hidden text-2xl">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- 🔗 NAV -->
+  <nav class="hidden md:flex border-t">
+    <div class="max-w-7xl mx-auto w-full px-6 py-3 flex justify-start gap-10 text-sm font-semibold">
+
+      <a href="index.html" class="text-red-500">HOME</a>
+      <a href="recipe.html" class="hover:text-red-500">RECIPES</a>
+      <a href="blog.html" class="hover:text-red-500">BLOG</a>
+      <a href="about.html" class="hover:text-red-500">ABOUT ME</a>
+
+    </div>
+  </nav>
+
+  <!-- 📱 Mobile Nav -->
+  <div id="mobileMenu" class="hidden flex-col items-start max-w-7xl mx-auto px-6 gap-4 py-4 border-t md:hidden">
+
+    <a href="index.html" class="text-red-500">HOME</a>
+    <a href="recipe.html">RECIPES</a>
+    <a href="blog.html">BLOG</a>
+    <a href="about.html">ABOUT ME</a>
+
+    <!-- Mobile Search -->
+    <div class="flex items-center gap-2 border-b border-gray-400 w-full mt-2">
+      <input type="text" placeholder="Search"
+        class="w-full px-2 py-1 outline-none bg-transparent text-sm">
+      <button class="bg-red-500 text-white p-2 rounded-full text-sm">
+        🔍
+      </button>
+    </div>
+
+  </div>
+
+</header>
+
+<section class="bg-white-100 py-10">
+
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <!-- LEFT CONTENT -->
+    <div class="md:col-span-2">
+
+      <!-- Title -->
+      <h1 class="text-3xl md:text-4xl font-semibold mb-6">
+        Fudgy cherry brownies
+      </h1>
+
+      <!-- Author -->
+      <div class="flex items-center gap-4 mb-6">
+        <img src="images/profile.png" class="w-14 h-14 rounded-full object-cover">
+
+        <div>
+          <p class="font-bold">Tiffy</p>
+          <p class="text-white-500 text-sm">February 27, 2025</p>
+        </div>
+
+        <div class="h-8 w-[1px] bg-white-300 mx-4"></div>
+
+        <!-- Social -->
+        <div class="flex gap-4 text-red-500 text-xl">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-youtube"></i>
+        </div>
+      </div>
+
+      <!-- IMAGE SLIDER -->
+      <div class="relative">
+
+        <img id="mainImage"
+          src="images/recipe des 4.png"
+          class="w-full h-[450px] object-cover rounded-lg">
+
+             <!-- RECIPE META -->
+      <div class="flex flex-wrap items-center gap-6 text-white-600 text-sm border-y py-4">
+
+        <span class="flex items-center gap-2">⏱ 30 Minutes</span>
+        <span class="flex items-center gap-2">👨‍🍳 Super Easy</span>
+        <span class="flex items-center gap-2">🍽 4 persons</span>
+        <span class="flex items-center gap-2">🍲 Main Dish</span>
+
+      </div>
+        <!-- Arrows -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+
+          <button onclick="prevImage()"
+            class="bg-black/70 text-white px-3 py-1 rounded-md">
+            ❮
+          </button>
+
+          <button onclick="nextImage()"
+            class="bg-black/70 text-white px-3 py-1 rounded-md">
+            ❯
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div>
+
+      <h2 class="text-xl font-bold mb-6">Latest Recipes</h2>
+
+      <div class="space-y-5">
+
+        <!-- Item -->
+        <div class="flex gap-4 items-center">
+          <a href="apple.html">
+          <img src="images/latest recipe in des 1.png"
+            class="w-20 h-20 object-cover rounded-md">
+          <div>
+            <p class="font-medium">Chickpea Salad</p>
+            <p class="text-sm text-gray-500">April 25, 2025</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex gap-4 items-center">
+          <a href="lasa.html">
+          <img src="images/latest recipe in des2.png"
+            class="w-20 h-20 object-cover rounded-md">
+          <div>
+            <p class="font-medium">Crispy Corn</p>
+            <p class="text-sm text-gray-500">May 7, 2025</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex gap-4 items-center">
+          <a href="mutton.html">
+          <img src="images/latest recipe in des 3.png"
+            class="w-20 h-20 object-cover rounded-md">
+          <div>
+            <p class="font-medium">Barley Soup</p>
+            <p class="text-sm text-gray-500">May 25, 2025</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex gap-4 items-center">
+          <a href="choco.html">
+          <img src="images/latest recipe in des 4.png"
+            class="w-20 h-20 object-cover rounded-md">
+          <div>
+            <p class="font-medium">Mutton Rogan Josh</p>
+            <p class="text-sm text-gray-500">May 25, 2025</p>
+            </a>
+          </div>
+        </div>
+        <div class="flex gap-4 items-center">
+           <a href="apple.html">
+          <img src="images/latest recipe in des 5.png"
+            class="w-20 h-20 object-cover rounded-md">
+          <div>
+            <p class="font-medium">Hazelnut cookies</p>
+            <p class="text-sm text-gray-500">May 25, 2025</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="bg-white-100 py-16">
+
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+
+    <!-- LEFT CONTENT -->
+    <div class="md:col-span-2">
+
+      <!-- DESCRIPTION -->
+      <p class="text-gray-800 text-lg leading-relaxed mb-8 border-b pb-6">
+        This hearty and easy stuffed shells with ground beef recipe is the perfect one
+        pan meal that the whole family will love! Plus, it can be made ahead and
+        frozen, so you have a delicious, make ahead meal ready for those busy nights
+        when you don’t have time to cook.
+      </p>
+
+      <!-- INGREDIENTS -->
+      <h2 class="text-2xl font-semibold underline mb-6">Ingredients:</h2>
+
+      <ul class="space-y-6 text-lg">
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          2 - pieces chicken thighs
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          200g ground meat
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          5 whole eggs
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          2 cups boiled potatoes peeled
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          1/2 cup walnuts
+        </li>
+
+      </ul>
+
+      <!-- DRESSING -->
+      <h3 class="text-xl font-semibold underline mt-10 mb-6">For Dressing:</h3>
+
+      <ul class="space-y-6 text-lg">
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          2 cups blueberries, washed and picked
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          Fresh herbs (parsley / cilantro)
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          1 tablespoon honey
+        </li>
+
+        <li class="flex items-center gap-4">
+          <span class="w-5 h-5 border-2 border-black rounded-full"></span>
+          300g Mayonnaise
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="space-y-12 text-center">
+
+      <!-- LOGO -->
+      <div>
+        <img src="images/logo.png" class="mx-auto h-10">
+        <p class="mt-2 text-lg">Healthy recipes for busy people</p>
+      </div>
+
+      <!-- SOCIAL ICONS -->
+      <div class="flex justify-center gap-4 text-white">
+        <a class="bg-red-500 p-3 rounded-full">🐦</a>
+        <a class="bg-red-500 p-3 rounded-full">📘</a>
+        <a class="bg-red-500 p-3 rounded-full">📷</a>
+        <a class="bg-red-500 p-3 rounded-full">▶</a>
+        <a class="bg-red-500 p-3 rounded-full">in</a>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="text-left">
+        <div class="flex items-center border-b pb-2">
+          <input type="email"
+            placeholder="Enter your email address here"
+            class="w-full outline-none bg-transparent text-gray-700">
+          <button class="text-black text-xl">➤</button>
+        </div>
+        <p class="text-sm mt-2 text-gray-600">
+          *Be informed about the latest recipes and workshops
+        </p>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <div>
+        <h3 class="text-lg font-medium mb-4">
+          Share your meals with us on Instagram
+        </h3>
+
+        <div class="grid grid-cols-3 gap-3">
+          <img src="images/share image insta in des 1.png" class="rounded-lg h-24 w-full object-cover">
+          <img src="images/share image insta in des 2.png" class="rounded-lg h-24 w-full object-cover">
+          <img src="images/share image insta in des 3.png" class="rounded-lg h-24 w-full object-cover">
+          <img src="images/share image insta in des 4.png" class="rounded-lg h-24 w-full object-cover">
+          <img src="images/share image insta in des 5.png" class="rounded-lg h-24 w-full object-cover">
+          <img src="images/share image insta in des 6.png" class="rounded-lg h-24 w-full object-cover">
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="px-6 md:px-10 mt-8">
+
+  <div class="bg-[#efedea] px-5 py-3 flex items-center gap-6">
+
+    <!-- LEFT TITLE -->
+    <div class="text-lg font-medium text-gray-900 whitespace-nowrap pr-5 border-r border-gray-400">
+      Nutrition Information
+    </div>
+
+    <!-- RIGHT STATS -->
+    <div class="flex items-center gap-8">
+
+      <div class="text-center">
+        <p class="text-lg font-semibold">200g</p>
+        <p class="text-gray-600 text-xs">Fat</p>
+      </div>
+
+      <div class="text-center">
+        <p class="text-lg font-semibold">100g</p>
+        <p class="text-gray-600 text-xs">Protein</p>
+      </div>
+
+      <div class="text-center">
+        <p class="text-lg font-semibold">146g</p>
+        <p class="text-gray-600 text-xs">Sugar</p>
+      </div>
+
+      <div class="text-center">
+        <p class="text-lg font-semibold">436g</p>
+        <p class="text-gray-600 text-xs">Calories</p>
+      </div>
+
+      <div class="text-center">
+        <p class="text-lg font-semibold">24g</p>
+        <p class="text-gray-600 text-xs">Carbs</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="max-w-6xl mx-auto px-6 md:px-12 py-16">
+
+  <!-- TITLE -->
+  <div class="flex items-center gap-6 mb-10">
+    <h2 class="text-2xl font-semibold border-b-2 border-black pb-1">
+      Directions:
+    </h2>
+    <div class="flex-1 border-b border-gray-300"></div>
+  </div>
+
+  <!-- STEP -->
+  <div class="space-y-12">
+
+    <!-- STEP 1 -->
+    <div class="flex gap-6">
+
+      <!-- NUMBER -->
+      <div class="min-w-[60px]">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-red-600 text-white text-xl font-semibold">
+          1
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="space-y-4">
+
+        <h3 class="text-xl font-semibold">
+          Make the barbecue sauce:
+        </h3>
+
+        <p class="text-gray-700 leading-relaxed">
+          In a medium saucepan, mix the tomato ketchup, brown sugar, apple cider vinegar,
+          soy sauce, and Worcestershire sauce. Stir until the brown sugar is fully dissolved
+          and the mixture is smooth. Sprinkle in the smoked paprika, garlic powder, onion
+          powder, black pepper, and cayenne pepper (if using). Mix well.
+        </p>
+
+        <!-- IMAGES -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-4">
+          <img src="images/recipe des directn 1.png" class="rounded-lg object-cover h-40 w-full">
+          <img src="images/recipe des directn 2.png" class="rounded-lg object-cover h-40 w-full">
+         
+        </div>
+
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="flex gap-6">
+
+      <div class="min-w-[60px]">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-red-600 text-white text-xl font-semibold">
+          2
+        </div>
+      </div>
+
+      <div class="space-y-4">
+
+        <h3 class="text-xl font-semibold">
+          Cook the chicken:
+        </h3>
+
+        <p class="text-gray-700 leading-relaxed">
+          Cook the chicken in a pan until golden and fully cooked.
+          Let it rest before shredding or slicing.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="flex gap-6">
+
+      <div class="min-w-[60px]">
+        <div class="w-14 h-14 flex items-center justify-center rounded-full bg-red-600 text-white text-xl font-semibold">
+          3
+        </div>
+      </div>
+
+      <div class="space-y-4">
+
+        <h3 class="text-xl font-semibold">
+          Mix with sauce:
+        </h3>
+
+        <p class="text-gray-700 leading-relaxed">
+          Combine the cooked chicken with the prepared barbecue sauce.
+          Mix well and cook for a few minutes until flavors blend.
+        </p>
+
+        <!-- IMAGES -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-4">
+          <img src="images/recipe des directn 3.png" class="rounded-lg object-cover h-40 w-full">
+          <img src="images/recipe des directn 4.png" class="rounded-lg object-cover h-40 w-full">
+          <img src="images/recipe des directn 5.png" class="rounded-lg object-cover h-40 w-full">
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="bg-gray-100 py-16">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- TITLE -->
+    <div class="flex items-center gap-6 mb-10">
+      <h2 class="text-2xl font-semibold border-b-2 border-black pb-1">
+        Try this also
+      </h2>
+      <div class="flex-1 border-b border-gray-300"></div>
+    </div>
+
+    <!-- SLIDER -->
+    <div class="relative">
+
+      <!-- CARDS WRAPPER -->
+      <div id="recipeSlider"
+        class="flex gap-6 overflow-hidden scroll-smooth">
+
+        <!-- CARD -->
+        <div class="min-w-[260px] bg-white rounded-2xl shadow-lg overflow-hidden">
+          <a href="apple.html">
+          <img src="images/try this 1.png"
+            class="w-full h-60 object-cover">
+          <p class="text-center p-4 font-medium">Time saving meal prep</p>
+          </a>
+        </div>
+
+        <div class="min-w-[260px] bg-white rounded-2xl shadow-lg overflow-hidden">
+          <a href="choco.html">
+          <img src="images/try this 2.png"
+            class="w-full h-60 object-cover">
+          <p class="text-center p-4 font-medium">Toddler-friendly foods</p>
+          </a>
+        </div>
+
+        <div class="min-w-[260px] bg-white rounded-2xl shadow-lg overflow-hidden">
+          <a href="mutton.html">
+          <img src="images/try this 3.png"
+            class="w-full h-60 object-cover">
+          <p class="text-center p-4 font-medium">10-must try vegan recipes</p>
+          </a>
+        </div>
+
+        <div class="min-w-[260px] bg-white rounded-2xl shadow-lg overflow-hidden">
+          <a href="lasa.html">
+          <img src="images/try this 4.png"
+            class="w-full h-60 object-cover">
+          <p class="text-center p-4 font-medium">Canning and preserving methods</p>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- ARROWS -->
+      <button onclick="slideLeft()"
+        class="absolute left-0 top-1/2 -translate-y-1/2 bg-black/70 text-white p-2 rounded-full">
+        ❮
+      </button>
+
+      <button onclick="slideRight()"
+        class="absolute right-0 top-1/2 -translate-y-1/2 bg-black/70 text-white p-2 rounded-full">
+        ❯
+      </button>
+
+    </div>
+
+    <!-- DOTS -->
+    <div class="flex justify-center mt-6 gap-2">
+      <span class="dot w-2 h-2 bg-gray-400 rounded-full"></span>
+      <span class="dot w-2 h-2 bg-gray-400 rounded-full"></span>
+      <span class="dot w-2 h-2 bg-gray-400 rounded-full"></span>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-16 bg-white text-center px-6 py-10">
+
+  <!-- Centered Logo -->
+  <img src="images/logo.png"
+       alt="My Kitchen Logo"
+       class="h-10 mx-auto">
+
+  <p class="mt-3 text-gray-600">
+    Healthy recipes for busy people
+  </p>
+
+<!-- Social Icons -->
+<div class="flex justify-center gap-4 mt-5 text-xl">
+
+  <a href="https://twitter.com" target="_blank">
+    <i class="bi bi-twitter text-red-600 hover:text-red-800"></i>
+  </a>
+
+  <a href="https://facebook.com" target="_blank">
+    <i class="bi bi-facebook text-red-600 hover:text-red-800"></i>
+  </a>
+
+  <a href="https://instagram.com" target="_blank">
+    <i class="bi bi-instagram text-red-600 hover:text-red-800"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank">
+    <i class="bi bi-youtube text-red-600 hover:text-red-800"></i>
+  </a>
+
+  <a href="https://linkedin.com" target="_blank">
+    <i class="bi bi-linkedin text-red-600 hover:text-red-800"></i>
+  </a>
+
+</div>
+
+  <!-- Email -->
+  <div class="mt-6 max-w-sm mx-auto relative">
+    <input type="email"
+      placeholder="Enter your email address here"
+      class="w-full border-b border-gray-400 outline-none py-2 pr-10 text-sm bg-transparent"/>
+
+    <span class="absolute right-2 top-1/2 -translate-y-1/2 text-primary">
+      ➤
+    </span>
+  </div>
+
+  <p class="text-xs text-gray-500 mt-2">
+    *Be informed about the latest recipes and workshops
+  </p>
+
+  <!-- Bottom -->
+  <div class="flex flex-col md:flex-row justify-between items-center mt-10 text-sm text-gray-600">
+
+   <a href="privacy.html" class="mb-2 md:mb-0 hover:underline">
+  Privacy Policy
+</a>
+
+    <p>copyrights 2022 © my kitchen</p>
+
+  </div>
+
+</footer>
+</body>
+</html>
